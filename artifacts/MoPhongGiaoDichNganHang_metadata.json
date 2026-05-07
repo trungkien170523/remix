@@ -1,0 +1,242 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "NguoiNhanKhongHopLe",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "SoDuKhongDu",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "SoTienKhongHopLe",
+				"type": "error"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "nguoiGui",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "nguoiNhan",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "soTien",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "soDuNguoiGui",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "soDuNguoiNhan",
+						"type": "uint256"
+					}
+				],
+				"name": "DaChuyenTien",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "taiKhoan",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "soTien",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "soDuMoi",
+						"type": "uint256"
+					}
+				],
+				"name": "DaNapTien",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "taiKhoan",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "soTien",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "soDuMoi",
+						"type": "uint256"
+					}
+				],
+				"name": "DaRutTien",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "chuHopDong",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "nguoiNhan",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "soTien",
+						"type": "uint256"
+					}
+				],
+				"name": "chuyenTien",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "soTien",
+						"type": "uint256"
+					}
+				],
+				"name": "napTien",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "soTien",
+						"type": "uint256"
+					}
+				],
+				"name": "rutTien",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "taiKhoan",
+						"type": "address"
+					}
+				],
+				"name": "xemSoDu",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "xemSoDuCuaToi",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"supermario.sol": "MoPhongGiaoDichNganHang"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"supermario.sol": {
+			"keccak256": "0xe53611f02d627b3b6800bc7847e99adeb8915f41ca6db11d036dd1f51e0a1b37",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0abeb849b61b1570cf50d74c3fdb968e2c47f9f9d76489d79192ffe7a2cf51ea",
+				"dweb:/ipfs/QmRjXwGC4sNDpUni5P2cBkDbz4cmETa1KmGXQTwD9hpeye"
+			]
+		}
+	},
+	"version": 1
+}

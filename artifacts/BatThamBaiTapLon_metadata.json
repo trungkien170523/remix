@@ -1,0 +1,318 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "BaiTapDaTonTai",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "BaiTapKhongTonTai",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "ChiGiangVienMoiDuocThucHien",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "ChuaBatTham",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "ChuaCoBaiTapNao",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "DaBatThamRoi",
+				"type": "error"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "taiKhoan",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "maSoBaiTap",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "tenBaiTap",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "thoiGianBatTham",
+						"type": "uint256"
+					}
+				],
+				"name": "DaBatThamNgauNhien",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "maSo",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "tenBaiTap",
+						"type": "string"
+					}
+				],
+				"name": "DaThemBaiTap",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "maSo",
+						"type": "uint256"
+					}
+				],
+				"name": "DaXoaBaiTap",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "batThamNgauNhien",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "giangVien",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "laySoLuongBaiTap",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "viTri",
+						"type": "uint256"
+					}
+				],
+				"name": "lietKeBaiTapTheoViTri",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "maSo",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "tenBaiTap",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "maSo",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "tenBaiTap",
+						"type": "string"
+					}
+				],
+				"name": "themBaiTap",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "taiKhoan",
+						"type": "address"
+					}
+				],
+				"name": "traCuuTheoTaiKhoan",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "maSo",
+						"type": "uint256"
+					}
+				],
+				"name": "xemBaiTap",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "xemKetQuaCuaToi",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "maSo",
+						"type": "uint256"
+					}
+				],
+				"name": "xoaBaiTap",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"conmuabuon.sol": "BatThamBaiTapLon"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"conmuabuon.sol": {
+			"keccak256": "0x4b8d5e8bd1738b3afcb829a6d10e84d51cea437637d77c63824106796c9c78c0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://fd8fb2d3377c1d65fe304b36f8e347ff6f603b4e7cac84b2a399fdd44ae4d288",
+				"dweb:/ipfs/QmWh9ttCfYQZmpqnKyNeYGZgLr4LJbrSFduFiETToVg21c"
+			]
+		}
+	},
+	"version": 1
+}
